@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="exp.css">
+</head>
+
+<body>
+    <nav>
+        <label for="search">Search</label>
+        <input type="text" placeholder="search" id="search">
+        <input type="password" placeholder="passowrd">
+        <button>Log In</button>
+        <!-- id="signup" is a ID selector -->
+        <button id="signup" style="color: rgb(18, 39, 200);">Sign Up</button>
+    </nav>
+
+    <!-- Adjacent selector- select only the paragraph that are immediately preceded by an <h1> -->
+    <!-- h1 + p{color:red;} -->
+
+    <main>
+        <!--(Descendant selector) li a{color:teal;} select all <a>'s that are nested inside an <li> -->
+        <section class="post">
+            <h1>Popular Posts</h1>
+            <span>Posted by <a href="#213adas">/u/not_funny</a></span>
+            <h3>Lol look at this hillarious meme <span class="tag">funny</span></h3>
+            <button>+Vote</button>
+            <hr>
+        </section>
+
+        <hr>
+        <section class="post">
+            <span>Posted by<a href="#213adas">/u/gooner4lyfe</a></span>
+            <h3>Happy Birthday to the strongest defender/bodyguard in the prem! <span class="tag">gunners</span></h3>
+            <button>+Vote</button>
+            <hr>
+        </section>
+
+        <hr>
+        <section class="post">
+            <span>Posted by <a href="#213adas">/u/dogfan</a></span>
+            <h3>This corgi got some good stuff from the vet. <span class="tag">dogs</span></h3>
+            <button>+Vote</button>
+            <hr>
+        </section>
+        <footer>
+            <nav>
+                <ul>
+                    <li><a href="Chickens.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="www.google.com">Google</a></li>
+                    <!-- .tag{color:green;} is a class  selector-->
+                    <li><a class="tag" href="index1.html">Puppies</a></li>
+                </ul>
+            </nav>
+            <a href="#licenses">Content is available under these licenses</a>
+        </footer>
+
+        <p>
+            The HTML element represents a section of a page whose purpose is to provide navigation links, either within
+            the current document or to other documents. Common examples of navigation sections are menus, tables of
+            contents, and indexes.
+        </p>
+    </main>
+</body>
+
+</html>

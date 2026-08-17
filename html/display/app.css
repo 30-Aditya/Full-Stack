@@ -1,0 +1,13 @@
+h1 {
+    background-color: blanchedalmond;
+    border: 1px solid black;
+    display: inline;
+}
+
+span {
+    background-color: paleturquoise;
+    border: 1px solid black;
+    display: none;
+
+
+}

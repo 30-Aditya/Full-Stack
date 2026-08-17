@@ -1,0 +1,90 @@
+* {
+    background-color: burlywood;
+}
+
+button {
+    font-size: 30px;
+}
+
+/* multiple selector */
+h1,
+h3,
+h5 {
+    color: black;
+}
+
+/* ID selector */
+#signup {
+    background-color: #1d3557;
+    color: #f1daee;
+}
+
+/* SELECTOR */
+span {
+    color: #457;
+}
+
+/* class selector */
+.tag {
+    background-color: #e63946;
+    color: #f1faee;
+}
+
+/* Descendent selector */
+.post a {
+    color: #00ad5c;
+}
+
+/* Descendent selector */
+footer a {
+    color: red;
+}
+
+/* Adjacent selector */
+/* h3+button {
+    background-color: blue;
+    color: magenta;
+} */
+
+/* Direct Child */
+/* select only <a>'s that are direct children of a <footer> element*/
+footer>a {
+    color: #457b9d;
+}
+
+/* Attribute selector */
+/* select all input elements where the type aattribute is set to "text" */
+/* input {
+    color: black;
+} */
+
+input[type="password"] {
+    color: teal;
+}
+
+a[href*="google"] {
+    color: moccasin;
+}
+
+/* Pseudo Class */
+
+.post button:hover {
+    background-color: #e63946;
+    color: #f1faee;
+}
+
+/* Pseudo element */
+h3::first-letter {
+    font-size: 50px;
+}
+
+p::first-line {
+    color: purple;
+}
+
+p::selection {
+    background-color: #fcbf49;
+}
+
+/* Cascade Rule*/
+/* !IMPORTANT > INLINE style > ID > CLASS > ELEMENT */
